@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Экспедиция: три источника</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #f4f8ea;
+      color: #17210e;
+      font: 15px/1.5 system-ui;
+    }
+
+    h1 {
+      font-size: 24px;
+      line-height: 1.2;
+    }
+
+    h2,
+    h3 {
+      font-size: 18px;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+      box-sizing: border-box;
+    }
+
+    button {
+      background: #c5f82a;
+      border: 1px solid #abc94c;
+      border-radius: 8px;
+      padding: 9px 13px;
+      cursor: pointer;
+      margin: 4px;
+    }
+
+    button:disabled {
+      opacity: 0.5;
+    }
+
+    input,
+    select,
+    textarea {
+      padding: 9px;
+      border: 1px solid #bacda3;
+      border-radius: 7px;
+      max-width: 100%;
+      background: white;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0;
+    }
+
+    label input[type=checkbox],
+    label input[type=radio] {
+      width: auto;
+    }
+
+    textarea {
+      width: 100%;
+      height: 100px;
+    }
+
+    p {
+      margin: 10px 0;
+    }
+
+    .card {
+      background: white;
+      padding: 13px;
+      border: 1px solid #d2dfc0;
+      border-radius: 12px;
+      margin: 9px 0;
+    }
+
+    .active {
+      background: #d5f58c;
+    }
+
+    .error {
+      color: #b13f28;
+    }
+
+    .muted {
+      color: #81926d;
+    }
+
+    a {
+      color: #62852e;
+    }
+
+    .row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .done {
+      text-decoration: line-through;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    output {
+      display: block;
+      white-space: pre-wrap;
+      background: #e3edce;
+      padding: 10px;
+      border-radius: 8px;
+      margin: 9px 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font-size: 13px;
+    }
+  </style>
+
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <h1>Штаб экспедиции</h1>
+
+  <button id="load">Загрузить отряды</button>
+  <button id="fail">Показать ошибку</button>
+
+  <output id="result">Готово</output>
+  <p id="loading">Готово</p>
+</body>
+</html>
